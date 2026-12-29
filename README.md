@@ -23,9 +23,9 @@ You say her name and she listens. Mochi hears you, works out what you need, and 
 
 A fox-girl companion who lives on the desktop as a 3D model. She answers out loud, moves her face and body, comments on what's on screen, and remembers past conversations. A health monitor watches each part of her and restarts what breaks.
 
-<a href="https://zeesdomain.itch.io/physicalfood"><img src="GitHub_Profile_Farm/assets/physicalfood.svg" width="100%" alt="PhysicalFood: a physics game about food, made in Unity with C#. Playable on itch.io."></a>
+<a href="https://zeesdomain.itch.io/physicalfood"><img src="GitHub_Profile_Farm/assets/physicalfood.svg" width="100%" alt="PhysicalFood: a first-person food delivery game, made in Unity with C#. Playable on itch.io."></a>
 
-**[Play it on itch.io](https://zeesdomain.itch.io/physicalfood)**
+A first-person food delivery game with combat, AI navigation, upgrades and saving. **[Play it on itch.io](https://zeesdomain.itch.io/physicalfood)**
 
 <img src="GitHub_Profile_Farm/assets/neverending.svg" width="100%" alt="Neverending: a grappling hook, an endless castle and a new map each seed. Unreal, C++.">
 
