@@ -1,219 +1,70 @@
-# Hey! I'm Dylan 👋
+<p align="center">
+  <img src="GitHub_Profile_Farm/assets/header.svg" width="100%" alt="Dylan Oakley. Games, AI and software. A pixel-art farm with rows of contrasting flowers.">
+</p>
 
-> ☕ **Software Engineer / Game Developer / AI Developer** who likes building things, breaking things, and figuring out *why* they broke.
+Hey, I'm Dylan. I'm a computer science student in North Carolina, and I build games, AI companions and desktop tools. I like taking an idea that sounds like *"that would be cool"* and turning it into something that works.
 
-I'm a student based in **North Carolina**, currently focused on **software engineering, game development, and AI**.
+**I'm looking for an internship or a remote or part-time developer job.** [Email me](mailto:09dylano@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/dylan-oakley-298477440/).
 
-I enjoy taking an idea that sounds like *"that would be cool"* and turning it into something that actually works.
+<p align="center"><img src="GitHub_Profile_Farm/assets/sign-crops.svg" width="300" alt="Prize Crops"></p>
 
-<div align="left">
+<img src="GitHub_Profile_Farm/assets/mochi.svg" width="100%" alt="Mochi: a voice assistant that lives on your desktop and helps run your PC. Python, Electron, local AI, Whisper.">
 
-[![Target Role](https://img.shields.io/badge/Looking%20for-Game%20%2F%20Software%20Developer-5865F2?style=for-the-badge)](#)
 
-📧 [Email Me](mailto:09dylano@gmail.com)
+You say her name and she listens. Mochi hears you, works out what you need, and opens the app, checks the schedule, or finds what's slowing the computer down.
 
-</div>
+- **Works offline by default:** wake word, speech recognition, the language model and her voice can all run on your own computer.
+- **Handles real tasks:** launches games, tracks daily habits, watches Twitch chat, and limits memory use by background apps.
+- **Asks first:** anything that deletes files or can't easily be undone needs a yes.
+- **Size:** 53 Python modules and about 22,500 lines, plus an Electron dashboard.
 
----
+<img src="GitHub_Profile_Farm/assets/popi.svg" width="100%" alt="Popi: a 3D companion who hears you, talks back and sees your screen. Python, three.js, Whisper, Ollama.">
 
-## 🚀 A Little About Me
 
-I'm passionate about **software, games, AI, and systems**, especially when I get to build something from the ground up.
+A fox-girl companion who lives on the desktop as a 3D model. She answers out loud, moves her face and body, comments on what's on screen, and remembers past conversations. A health monitor watches each part of her and restarts what breaks.
 
-Right now, I'm working toward becoming a **Game & Software Engineer**, with a particular interest in the technical side of interactive systems and AI.
+<a href="https://zeesdomain.itch.io/physicalfood"><img src="GitHub_Profile_Farm/assets/physicalfood.svg" width="100%" alt="PhysicalFood: a physics game about food, made in Unity with C#. Playable on itch.io."></a>
 
-A few things about me:
+**[Play it on itch.io](https://zeesdomain.itch.io/physicalfood)**
 
-* 🔭 **Currently building:** A 3D FPS game
-* 🧠 **Currently learning:** Large-scale AI handling
-* 🎮 **Big interest:** Game development & AI
-* 🤖 **I love:** Automation, AI & backend systems
-* ☕ **Development fuel:** Coffee
-* 🌱 **Always trying to:** Learn something I couldn't build yesterday
-* 💬 **Ask me about:** Physics simulation • Multithreading • Real-time systems
-* 🎯 **Long-term goal:** Passionately creating software that helps make the world a little better
+<img src="GitHub_Profile_Farm/assets/neverending.svg" width="100%" alt="Neverending: a grappling hook, an endless castle and a new map each seed. Unreal, C++.">
 
-> **My philosophy:** I'd rather build something interesting and learn from it than wait until I know everything first.
+The castle is generated in chunks from a seed, so the same seed always builds the same map. The grapple responds instantly for the player while the server stays in charge.
 
----
+> The code for these four isn't public yet. I'm happy to show it to you: [just ask](mailto:09dylano@gmail.com).
 
-## 🛠️ What I Like Building
+<img src="GitHub_Profile_Farm/assets/flowers-1.svg" width="100%" alt="">
 
-I tend to bounce between a few different areas:
+<p align="center"><img src="GitHub_Profile_Farm/assets/sign-shed.svg" width="300" alt="The Tool Shed"></p>
 
-### 🎮 Games & Interactive Systems
+Small projects where I built the low-level pieces of a game engine myself. The code is all here.
 
-I love figuring out what makes games **feel good**, not just what makes them technically work.
+| Project | What it does | Built with |
+|:--|:--|:--|
+| 🌻 [**Memory Pool Allocator**](https://github.com/09dylano-ux/cpp20-memory-pool-allocator) | Hands out fixed-size memory blocks from one slab, with a benchmark against `new` | C++20 |
+| 🪻 [**Multiplayer State Sync**](https://github.com/09dylano-ux/multiplayer-state-sync) | Client prediction and server reconciliation over UDP | C# |
+| 🌷 [**Quadtree**](https://github.com/09dylano-ux/spatial-partitioning-quadtree) | Finds nearby objects without checking all 2,000 of them | C++ |
+| 🌼 [**A\* Pathfinding Visualizer**](https://github.com/09dylano-ux/astar-pathfinding-visualizer) | Draws the search in the terminal as it runs, using my own min-heap | C# |
+| 🌺 [**3D Math Library**](https://github.com/09dylano-ux/custom-3d-math-library) | Header-only vectors, 4×4 matrices, and quaternions with slerp | C++ |
 
-Things I'm interested in:
+<img src="GitHub_Profile_Farm/assets/flowers-2.svg" width="100%" alt="">
 
-* Game mechanics
-* Gameplay systems
-* Performance optimization
-* Rendering
-* Physics
-* Tools & pipelines
-* Multiplayer systems
-* Procedural generation
-* Game AI
+<p align="center"><img src="GitHub_Profile_Farm/assets/sign-field.svg" width="300" alt="More in the Field"></p>
 
----
+| Project | What it does | Built with |
+|:--|:--|:--|
+| 🌾 **Maze Incremental** | An idle game with five kinds of puzzle and progress while you're away | Unity, C# |
+| 🎃 **Twitch Bot** | 20 chat commands and stream overlays, with automated tests | Node.js |
+| 🍄 **Background Limiter** | Gives games more room by slowing down apps you aren't using | C#, Windows |
+| 🍓 **Aether Zone Games** | A website for my game projects | React, TypeScript |
+| 🫐 **Discord Bot** | A bot for Discord servers | Discord API |
+| 🔥 **Emberveil** | A playable game demo for Windows | Windows build |
 
-### 🤖 AI & Automation
+<p align="center">
+  <img src="GitHub_Profile_Farm/assets/sign-mail.svg" width="300" alt="Mailbox"><br><br>
+  <a href="mailto:09dylano@gmail.com"><b>Email</b></a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/dylan-oakley-298477440/"><b>LinkedIn</b></a> &nbsp;•&nbsp;
+  <a href="https://zeesdomain.itch.io/physicalfood"><b>itch.io</b></a>
+</p>
 
-AI is one of the areas I'm most excited about.
-
-I like experimenting with **AI that actually does things**, rather than just asking a model questions.
-
-Some areas I'm interested in:
-
-* Local LLMs
-* AI agents
-* Discord / Twitch bots
-* Computer vision
-* Speech recognition
-* Text-to-speech
-* Automation
-* RAG & vector databases
-
-**Currently experimenting with:** Interactive AI characters in games.
-
----
-
-### ☁️ Software & Infrastructure
-
-I also enjoy the side of development that happens *behind the scenes*.
-
-I'm interested in:
-
-* APIs
-* Backend architecture
-* Databases
-* Networking
-* Cloud infrastructure
-* Distributed systems
-* Docker
-* CI/CD
-* Performance
-
----
-
-# ⭐ Featured Projects
-
-I'm currently building a collection of smaller systems-focused projects to deepen my understanding of **game development, performance, and software engineering fundamentals**.
-
-### 🧠 Custom Memory Pool Allocator
-
-`C++20` `Memory Management`
-
-A custom memory allocator designed to explore how dynamic memory allocation works under the hood and how specialized allocation strategies can improve performance.
-
-**Focus:**
-
-* Memory management
-* Allocation strategies
-* Performance
-* Low-level C++
-
----
-
-### 🗺️ A* Pathfinding Visualizer
-
-`C++` / `C#`
-
-A visual implementation of the **A*** pathfinding algorithm that demonstrates how game characters and other agents can efficiently navigate a world.
-
-**Focus:**
-
-* Pathfinding
-* Graph algorithms
-* Heuristics
-* Game AI
-* Visualization
-
----
-
-### 🌳 Spatial Partitioning Quadtree
-
-`C++` / `C#`
-
-A custom quadtree implementation for efficiently organizing and querying objects in 2D space.
-
-**Focus:**
-
-* Spatial partitioning
-* Collision detection
-* Search optimization
-* Data structures
-* Game performance
-
----
-
-### 📐 Custom 3D Math & Matrix Library
-
-`C++`
-
-A custom mathematical library built to better understand the mathematics behind 3D graphics and game engines.
-
-**Focus:**
-
-* Vectors
-* Matrices
-* Transformations
-* 3D mathematics
-* Graphics programming
-
----
-
-### 🌐 Multiplayer State Sync & Command Queue
-
-`C#` / `Node.js` / `C++`
-
-An exploration of how multiplayer games synchronize state between clients and servers while managing player commands and networked events.
-
-**Focus:**
-
-* Networking
-* Multiplayer architecture
-* State synchronization
-* Command queues
-* Real-time systems
-
----
-
-# 🧰 Languages
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-
----
-
-## 🎮 Technical Interests
-
-> The rabbit holes I currently enjoy falling into.
-
-**Game Development**
-Game engines • Rendering • Physics • Gameplay systems • Game AI
-
-**Systems**
-Memory management • Multithreading • Real-time systems • Performance optimization
-
-**AI**
-AI agents • Local LLMs • Voice AI • Computer vision • Interactive AI
-
-**Networking**
-Multiplayer architecture • State synchronization • Networking • Distributed systems
-
----
-
-## 🌱 Always Learning
-
-I'm still early in my career, so this profile is going to change a lot.
-
-New projects, new technologies, new mistakes, and hopefully a lot of things I can look back on and say:
-
-> *"I can't believe I used to do it that way."*
-
-Thanks for stopping by! 👋
+<sub>Pixel art is original. Lettering is <a href="https://fonts.google.com/specimen/Jersey+10">Jersey 10</a> (SIL Open Font License).</sub>
